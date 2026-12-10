@@ -1,21 +1,16 @@
-# import dependency
 from fastapi import FastAPI
 
-# create app
 app = FastAPI()
 
-# Home Route
 @app.get("/")
 def home() :
     return {
-        "message":"API is running"
+        "message" : "App is working"
     }
 
-# Users Route
-@app.get("/users")
-def users() :
-    return{
-        "users": [
-            "Anuj","Rohit","Saurabh"
-        ]
+@app.post("/create-user")
+def create_user(data:dict) :
+    return {
+        "message": "Request recived",
+        "data" : data
     }

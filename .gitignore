@@ -1,0 +1,9 @@
+# environment variables
+*.env
+
+# Development Environments
+.vscode
+.venv
+
+# build files
+__pycache__/
